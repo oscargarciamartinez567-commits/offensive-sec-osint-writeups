@@ -42,3 +42,9 @@ Usaban esta app para que tú pudieras rentar algún patín de la empresa y la em
 
 <img width="1600" height="763" alt="image" src="https://github.com/user-attachments/assets/6200536b-dfea-4af4-8adf-14bf8d7d3235" />
 
+
+
+De igual manera usaban Telegram para que las víctimas se sintieran más en confianza y siguieran depositando dinero.Después de que la víctima ya había depositado, la pasaban a un grupo de Telegram donde supuestamente había más personas ganando dinero con la plataforma. Ahí subían capturas de supuestos retiros, mensajes de agradecimiento y de que sí estaba funcionando.El administrador dejó claro que los miembros del grupo no podrían hablarse entre sí. Decía que era por reglas del grupo, pero en realidad era para que no detectaran el modus operandi. Si las víctimas hubieran podido hablarse, se hubieran dado cuenta de que a todas les decían lo mismo, que las ganancias eran falsas y que nadie podía retirar en realidad.De esa forma, el grupo no era para ayudar, sino para mantener la confianza y hacer que siguieran depositando más dinero
+
+<img width="1237" height="915" alt="image" src="https://github.com/user-attachments/assets/ef8efadc-3ebf-46f5-b951-10da7949dcf2" />
+<img width="1241" height="903" alt="image" src="https://github.com/user-attachments/assets/956d7e38-849c-48bf-b2ee-2ce66e996e84" />
