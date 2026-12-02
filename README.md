@@ -48,3 +48,10 @@ De igual manera usaban Telegram para que las víctimas se sintieran más en conf
 
 <img width="1237" height="915" alt="image" src="https://github.com/user-attachments/assets/ef8efadc-3ebf-46f5-b951-10da7949dcf2" />
 <img width="1241" height="903" alt="image" src="https://github.com/user-attachments/assets/956d7e38-849c-48bf-b2ee-2ce66e996e84" />
+
+
+Las víctimas depositaban USDT por la red TRON dentro de la app VERDO. La app mostraba un saldo falso para hacer creer que el depósito había caído, pero en realidad los fondos eran enviados a una billetera de paso controlada por los estafadores.
+
+ <img width="448" height="937" alt="image" src="https://github.com/user-attachments/assets/06de8430-472b-478e-89e0-3c9f4fd077d0" />
+
+<img width="1872" height="772" alt="image" src="https://github.com/user-attachments/assets/174f2461-1864-4b74-9263-25ec823229ec" />
